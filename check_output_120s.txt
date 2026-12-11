@@ -1,0 +1,2 @@
+{"valid": false, "level": null, "milestone": null, "score": null, "message": "accepted 0/1: []; time all:123s; rejected ['dual_unitary_peripheral_eigenvectors_ae']; first rejection [dual_unitary_peripheral_eigenvectors_ae]: timeout"}
+wall=123.70 seconds

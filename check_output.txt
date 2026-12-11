@@ -1,0 +1,2 @@
+{"valid": true, "level": "A", "milestone": "L4", "score": 1, "message": "accepted 1/1: ['dual_unitary_peripheral_eigenvectors_ae']; time all:196s"}
+wall=195.94 seconds

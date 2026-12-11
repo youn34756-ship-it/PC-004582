@@ -1,0 +1,12 @@
+d=2, width=1, column=False, factorization defect=2.68e-16
+d=2, width=1, column=True, factorization defect=2.48e-16
+d=2, width=2, column=False, factorization defect=9.99e-16
+d=2, width=2, column=True, factorization defect=4.45e-16
+d=2, width=3, column=False, factorization defect=3.34e-16
+d=2, width=3, column=True, factorization defect=3.89e-16
+d=3, width=1, column=False, factorization defect=2.29e-16
+d=3, width=1, column=True, factorization defect=2.37e-16
+d=3, width=2, column=False, factorization defect=5.72e-16
+d=3, width=2, column=True, factorization defect=3.89e-16
+d=4, width=1, column=False, factorization defect=2.94e-16
+d=4, width=1, column=True, factorization defect=4.44e-16
